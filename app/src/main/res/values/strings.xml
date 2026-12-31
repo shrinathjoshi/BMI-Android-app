@@ -1,3 +1,77 @@
 <resources>
-    <string name="app_name">"BMI Calculator "</string>
+    <string name="app_name">BMI Calculator</string>
+
+    <string name="registration_eyebrow">BMI CALCULATOR</string>
+    <string name="registration_title">Set up your profile</string>
+    <string name="registration_subtitle">Your details stay on this device and help personalise your tracker.</string>
+    <string name="name_label">Name</string>
+    <string name="age_label">Age</string>
+    <string name="phone_label">Phone number</string>
+    <string name="gender_label">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="register_button">Register</string>
+    <string name="name_error">Name cannot be empty</string>
+    <string name="age_error">Enter an age between 1 and 120</string>
+    <string name="phone_error">Enter a 10-digit phone number</string>
+    <string name="gender_error">Choose an option</string>
+
+    <string name="calculator_title">BMI Calculator</string>
+    <string name="welcome_with_name">Welcome, %1$s</string>
+    <string name="welcome_default">Welcome</string>
+    <string name="calculator_subtitle">Calculate your BMI using your height and weight.</string>
+    <string name="height_label">Height</string>
+    <string name="feet_label">Feet</string>
+    <string name="inches_label">Inches</string>
+    <string name="weight_label">Weight</string>
+    <string name="weight_unit">kg</string>
+    <string name="calculate_button">Calculate BMI</string>
+    <string name="history_button">View History</string>
+    <string name="height_error_required">Enter a height above 0 ft 0 in</string>
+    <string name="weight_error_required">Enter your weight</string>
+    <string name="weight_error_invalid">Enter a weight between 0 and 500 kg</string>
+    <string name="more_options">More options</string>
+    <string name="about_action">About</string>
+    <string name="about_title">About BMI Calculator</string>
+    <string name="about_message">Developed by Shrinath\nVersion 2.0.0</string>
+    <string name="close">Close</string>
+    <string name="exit_title">Exit app?</string>
+    <string name="exit_message">Your saved profile and history will stay on this device.</string>
+    <string name="exit_confirm">Exit</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="result_title">Your result</string>
+    <string name="result_heading">Your BMI is</string>
+    <string name="bmi_unit">kg/m²</string>
+    <string name="bmi_ranges_title">BMI ranges</string>
+    <string name="result_range_description">BMI ranges: Underweight below 18.5, Normal 18.5 to 24.9, Overweight 25 to 29.9, Obese 30 and above.</string>
+    <string name="result_range_underweight">Underweight\n&lt;18.5</string>
+    <string name="result_range_normal">Normal\n18.5–24.9</string>
+    <string name="result_range_overweight">Overweight\n25–29.9</string>
+    <string name="result_range_obese">Obese\n30+</string>
+    <string name="save_button">Save</string>
+    <string name="saving_button">Saving…</string>
+    <string name="saved_button">Saved</string>
+    <string name="share_button">Share</string>
+    <string name="back_button">Back</string>
+    <string name="result_saved">Saved to history</string>
+    <string name="result_save_failed">Could not save your result. Try again.</string>
+    <string name="result_share_failed">No app is available to share the result.</string>
+
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obese</string>
+
+    <string name="history_title">History</string>
+    <string name="history_loading">Loading history</string>
+    <string name="history_empty_title">No saved results</string>
+    <string name="history_empty_message">Calculate your BMI and save it to see it here.</string>
+    <string name="history_empty_action">Calculate BMI</string>
+    <string name="history_error_title">Could not load history</string>
+    <string name="history_error_message">Your saved results are still on this device.</string>
+    <string name="retry_button">Try again</string>
+    <string name="history_date_unavailable">Date unavailable</string>
+    <string name="history_count_one">1 saved result</string>
+    <string name="history_count_many">%1$d saved results</string>
 </resources>
